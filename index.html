@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão Barber Shop | Metrô Saúde - São Paulo</title>
+    <meta name="description" content="Estilo, cuidado e confiança na Zona Sul de São Paulo. Cortes modernos, barba alinhada e atendimento kids próximo ao Metrô Saúde. Agende seu horário.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            gold: '#B8860B',
+                            green: '#25D366'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased pb-24 md:pb-0 overflow-x-hidden">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- LOGOTIPO FIEL AO PRINT -->
+            <a href="#" class="flex items-center gap-3 bg-white border border-slate-200 px-3 py-1.5 rounded-xl shadow-xs hover:border-amber-500 transition"><span style="display:inline-flex;align-items:center;gap:10px;"><img src="data:image/jpeg;base64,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" alt="Conexão Barber Shop" data-peks-logo="true" style="height:40px;max-width:68px;width:auto;object-fit:contain;display:block;border-radius:8px;"><span style="font-weight:700;font-size:16px;letter-spacing:-0.01em;white-space:nowrap;">Conexão Barber Shop</span></span></a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#servicos" class="hover:text-amber-600 transition">Serviços</a>
+                <a href="#horarios" class="hover:text-amber-600 transition">Horários</a>
+                <a href="#galeria" class="hover:text-amber-600 transition">Trabalhos</a>
+                <a href="#avaliacoes" class="hover:text-amber-600 transition">Avaliações</a>
+                <a href="#localizacao" class="hover:text-amber-600 transition">Localização</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-3">
+                <a href="https://www.instagram.com/conexao_barber24/" target="_blank" class="bg-slate-100 hover:bg-slate-200 text-slate-800 p-2.5 rounded-xl transition">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                </a>
+                <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20um%20horário%20na%20Conexão%20Barber%20Shop." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl shadow-md transition flex items-center gap-2 text-sm">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+                    Agendar WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-white to-slate-100 py-16 lg:py-24 border-b border-slate-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200 mb-6 shadow-xs">
+                        <span class="w-2 h-2 rounded-full bg-amber-600 animate-pulse"></span>
+                        Próximo ao Metrô Saúde • São Paulo - SP
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                        Estilo, cuidado e confiança para o seu visual.
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Cortes modernos, barbas alinhadas e atendimento especializado para todas as idades — incluindo espaço dedicado para os pequenos. Venha renovar o visual na <strong class="text-slate-900">Conexão Barber Shop</strong>.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20um%20horário." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition text-center text-base flex items-center justify-center gap-3">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+                            Agendar Horário Agora
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Biobedas+40+Sao+Paulo" target="_blank" class="border-2 border-slate-300 hover:border-slate-900 text-slate-700 hover:text-slate-900 font-bold px-8 py-4 rounded-xl transition text-center text-base flex items-center justify-center gap-2 bg-white shadow-xs">
+                            Como Chegar
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-200 text-slate-800">
+                        <div class="flex items-center justify-between mb-6 border-b border-slate-100 pb-4">
+                            <div>
+                                <span class="text-amber-600 text-xs font-bold uppercase tracking-wider">Atendimento Premium</span>
+                                <h3 class="text-xl font-extrabold text-slate-900">Ambiente &amp; Experiência</h3>
+                            </div>
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">Aberto hoje</span>
+                        </div>
+                        <div class="space-y-4 text-sm text-slate-600">
+                            <div class="flex items-center gap-3 bg-slate-50 border border-slate-100 p-4 rounded-2xl">
+                                <span class="text-2xl">💈</span>
+                                <div>
+                                    <strong class="text-slate-900 block">Degradê &amp; Tesoura</strong>
+                                    <span>Técnicas modernas e acabamento impecável</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 bg-slate-50 border border-slate-100 p-4 rounded-2xl">
+                                <span class="text-2xl">🧸</span>
+                                <div>
+                                    <strong class="text-slate-900 block">Atendimento Kids</strong>
+                                    <span>Paciência e conforto para os pequenos</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 bg-slate-50 border border-slate-100 p-4 rounded-2xl">
+                                <span class="text-2xl">📍</span>
+                                <div>
+                                    <strong class="text-slate-900 block">Rua Biobedas, 40</strong>
+                                    <span>Metrô Saúde, São Paulo - SP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HORÁRIOS DE FUNCIONAMENTO -->
+    <section id="horarios" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-xs block mb-2">Horários</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mb-3">Horário de Funcionamento</h2>
+                <p class="text-slate-600 text-sm">Venha nos visitar nos horários que melhor se adaptam à sua rotina.</p>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 shadow-xs max-w-2xl mx-auto">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center border-b border-slate-200 pb-3">
+                        <span class="font-bold text-slate-900">Terça à Sábado</span>
+                        <span class="text-slate-600 font-semibold text-sm">09:00 – 19:00</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-slate-200 pb-3">
+                        <span class="font-bold text-slate-900">Segunda-feira</span>
+                        <span class="text-red-600 font-semibold text-sm">Fechado</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-slate-900">Domingo</span>
+                        <span class="text-red-600 font-semibold text-sm">Fechado</span>
+                    </div>
+                </div>
+                <div class="mt-8 text-center">
+                    <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20verificar%20a%20disponibilidade%20de%20horário." target="_blank" class="inline-block bg-slate-900 hover:bg-amber-600 text-white font-bold px-6 py-3 rounded-xl text-sm transition shadow-sm">
+                        Consultar Horário Disponível
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS & VALORES -->
+    <section id="servicos" class="py-20 bg-slate-100/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-xs block mb-2">Nossos Serviços</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Qualidade &amp; Precisão</h2>
+                <p class="text-slate-600 text-base">Escolha o seu serviço e agende direto pelo WhatsApp de forma rápida.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white border border-slate-200/80 p-6 rounded-2xl flex justify-between items-center shadow-xs">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">Corte Masculino</h3>
+                        <p class="text-slate-600 text-xs">Degradê, social, tesoura ou navalhado com acabamento.</p>
+                    </div>
+                    <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20Corte%20Masculino." target="_blank" class="bg-slate-900 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-xl text-xs transition shadow-xs">
+                        Agendar
+                    </a>
+                </div>
+
+                <div class="bg-white border border-slate-200/80 p-6 rounded-2xl flex justify-between items-center shadow-xs">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">Barba Completa</h3>
+                        <p class="text-slate-600 text-xs">Toalha quente, modelagem e navalha alinhada.</p>
+                    </div>
+                    <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20Barba%20Completa." target="_blank" class="bg-slate-900 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-xl text-xs transition shadow-xs">
+                        Agendar
+                    </a>
+                </div>
+
+                <div class="bg-white border border-slate-200/80 p-6 rounded-2xl flex justify-between items-center shadow-xs">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">Combo Cabelo + Barba</h3>
+                        <p class="text-slate-600 text-xs">O pacote completo para manter o visual em dia.</p>
+                    </div>
+                    <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20o%20Combo%20Cabelo%20+%20Barba." target="_blank" class="bg-slate-900 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-xl text-xs transition shadow-xs">
+                        Agendar
+                    </a>
+                </div>
+
+                <div class="bg-white border border-slate-200/80 p-6 rounded-2xl flex justify-between items-center shadow-xs">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">Atendimento Kids</h3>
+                        <p class="text-slate-600 text-xs">Corte infantil com cuidado e paciência.</p>
+                    </div>
+                    <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20Atendimento%20Kids." target="_blank" class="bg-slate-900 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-xl text-xs transition shadow-xs">
+                        Agendar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA DE TRABALHOS REAIS -->
+    <section id="galeria" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-xs block mb-2">Instagram @conexao_barber24</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mb-4">Nossos Trabalhos &amp; Cortes</h2>
+                <p class="text-slate-600 text-base">Confira o padrão de qualidade e acabamento que entregamos todos os dias aos nossos clientes.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-sm aspect-square flex items-center justify-center p-6 text-center text-white border border-slate-200 group relative">
+                    <div>
+                        <span class="text-3xl block mb-2">✂️</span>
+                        <span class="font-bold text-sm block mb-1">Degradê Perfeito</span>
+                        <span class="text-xs text-slate-400">Acabamento Navalhado</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-sm aspect-square flex items-center justify-center p-6 text-center text-white border border-slate-200 group relative">
+                    <div>
+                        <span class="text-3xl block mb-2">🧔‍♂️</span>
+                        <span class="font-bold text-sm block mb-1">Barba Desenhada</span>
+                        <span class="text-xs text-slate-400">Toalha Quente</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-sm aspect-square flex items-center justify-center p-6 text-center text-white border border-slate-200 group relative">
+                    <div>
+                        <span class="text-3xl block mb-2">👶</span>
+                        <span class="font-bold text-sm block mb-1">Estilo Kids</span>
+                        <span class="text-xs text-slate-400">Atendimento Infantil</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-sm aspect-square flex items-center justify-center p-6 text-center text-white border border-slate-200 group relative">
+                    <div>
+                        <span class="text-3xl block mb-2">⭐</span>
+                        <span class="font-bold text-sm block mb-1">Combo Completo</span>
+                        <span class="text-xs text-slate-400">Cabelo + Barba</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-10 text-center">
+                <a href="https://www.instagram.com/conexao_barber24/" target="_blank" class="inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold px-6 py-3 rounded-xl transition shadow-md text-sm">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                    Ver mais no Instagram (@conexao_barber24)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES DO GOOGLE -->
+    <section id="avaliacoes" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-xs block mb-2">Google Meu Negócio</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mb-4">O que dizem nossos clientes</h2>
+                <div class="flex items-center justify-center gap-2 mb-2">
+                    <span class="text-2xl font-black text-slate-900">5,0</span>
+                    <div class="text-amber-500 text-lg">
+                        ★★★★★
+                    </div>
+                </div>
+                <p class="text-slate-600 text-sm">Com base em <strong class="text-slate-900">15 avaliações</strong> verificadas no Google.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-xs flex flex-col justify-between">
+                    <p class="text-slate-700 italic text-sm mb-6">"Depois que fui a primeira vez nunca mais fui em outro lugar!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-900 text-amber-400 font-bold flex items-center justify-center text-sm">C</div>
+                        <div>
+                            <span class="block font-bold text-xs text-slate-900">Cliente Verificado</span>
+                            <span class="text-[10px] text-amber-600 font-semibold">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-xs flex flex-col justify-between">
+                    <p class="text-slate-700 italic text-sm mb-6">"Bom atendimento e boa execução do serviço"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-purple-700 text-white font-bold flex items-center justify-center text-sm">L</div>
+                        <div>
+                            <span class="block font-bold text-xs text-slate-900">Cliente Verificado</span>
+                            <span class="text-[10px] text-amber-600 font-semibold">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-xs flex flex-col justify-between">
+                    <p class="text-slate-700 italic text-sm mb-6">"Profissional atencioso e disposto a entender o que o cliente precisa."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-slate-800 text-amber-400 font-bold flex items-center justify-center text-sm">P</div>
+                        <div>
+                            <span class="block font-bold text-xs text-slate-900">Cliente Verificado</span>
+                            <span class="text-[10px] text-amber-600 font-semibold">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="py-20 bg-slate-100/60 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-amber-600 font-bold uppercase tracking-wider text-xs block mb-2">Onde Estamos</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 mb-6">Fácil acesso na Zona Sul de São Paulo</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Estamos localizados em um ponto estratégico, bem próximo ao Metrô Saúde. Venha nos visitar ou agende seu horário com antecedência.
+                    </p>
+                    <div class="space-y-4 mb-8 text-slate-700 text-sm">
+                        <div class="flex items-start gap-3">
+                            <span class="text-amber-600 font-bold text-base">📍</span>
+                            <div>
+                                <strong class="text-slate-900 block">Endereço:</strong>
+                                Rua Biobedas, 40 - Metrô Saúde, São Paulo - SP
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-amber-600 font-bold text-base">📞</span>
+                            <div>
+                                <strong class="text-slate-900 block">WhatsApp / Agendamentos:</strong>
+                                (11) 92106-2153
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Biobedas+40+Sao+Paulo" target="_blank" class="inline-block bg-slate-900 hover:bg-amber-600 text-white font-bold px-6 py-3.5 rounded-xl transition shadow-md text-sm">
+                        Abrir no Google Maps
+                    </a>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-slate-200 h-80 flex items-center justify-center text-slate-600 text-center shadow-xs">
+                    <div>
+                        <svg class="w-12 h-12 text-amber-600 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <p class="text-slate-900 font-bold text-sm mb-1">Rua Biobedas, 40 - Metrô Saúde</p>
+                        <p class="text-xs text-slate-500 mb-4">São Paulo - SP</p>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Biobedas+40+Sao+Paulo" target="_blank" class="text-xs bg-slate-100 border border-slate-200 text-slate-800 px-4 py-2 rounded-xl hover:bg-slate-900 hover:text-white transition font-semibold">Ver Rota Completa</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-10 text-center text-xs border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="mb-3 font-semibold text-slate-300 text-sm">Conexão Barber Shop • Estilo, Cuidado e Confiança</p>
+            <div class="flex justify-center gap-6 mb-4">
+                <a href="https://www.instagram.com/conexao_barber24/" target="_blank" class="text-slate-400 hover:text-white transition">Instagram</a>
+                <a href="https://wa.me/5511921062153" target="_blank" class="text-slate-400 hover:text-white transition">WhatsApp</a>
+            </div>
+            <p>© 2026 Conexão Barber Shop. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY BAR -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur border-t border-slate-200 p-3 flex items-center justify-around gap-3 shadow-xl">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Biobedas+40+Sao+Paulo" target="_blank" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-2.5 px-4 rounded-xl text-xs text-center border border-slate-300 flex items-center justify-center gap-1.5">
+            📍 Como Chegar
+        </a>
+        <a href="https://wa.me/5511921062153?text=Olá,%20gostaria%20de%20agendar%20um%20horário." target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-4 rounded-xl text-xs text-center flex items-center justify-center gap-1.5 shadow">
+            💬 WhatsApp
+        </a>
+    </div>
+
+
+</body></html>
